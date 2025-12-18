@@ -1,2 +1,6 @@
 fastapi
+pytest
+httpx
+flask
+uvicorn
 uvicorn
